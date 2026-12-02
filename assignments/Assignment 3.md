@@ -64,7 +64,7 @@ You will be assigned 2 different colleagues’ work to evaluate. After reading t
 {: .due }
 **Due: 9 am, Dec 4 → Submit to [Canvas](https://canvas.mit.edu/courses/40342).**
 
-Use AI as an editor or critic. What will you change based on the comments? Send full conversation and short reflection. (If you use AI in any way on the final draft, you must complete this version of the assignment.) For conscientious objectors: respond to your peer review. What will you change or not change? Submit this with your final draft. 
+Look at the comments on your essay from your peers and me. Then, use AI as an editor or critic. What will you change based on the comments (human or machine generated)? You must also send the full conversation and short reflection. (If you use AI in any way on the final draft, you must complete this version of the assignment.) For conscientious objectors: respond to your peer review. What will you change or not change? Submit this with your final draft. 
 
 ## (A3.8) Written final draft (at least 2500 words) 
 
